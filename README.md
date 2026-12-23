@@ -10,6 +10,7 @@ This kit has a bilingual English-Chinese RFQ spec sheet, a quote comparison tabl
 | [Quote comparison](templates/quote-comparison.csv) | See what each price includes |
 | [Sample checklist / 样品验收清单](templates/sample-checklist.md) | Check the first sample against the spec sheet |
 | [Filled-in example: 16nx](example/16nx-spec-sheet.md) | See the sheet used on a real open-source MIDI controller |
+| [Guide: box build service or sourcing agent?](guides/box-build-service-or-sourcing-agent.md) | Decide who to ask first, with published agent fees |
 
 > **v0, draft.** These templates have not been tested on a completed order yet, and the Chinese has not been reviewed by someone who works in manufacturing. The cases below are other people's published accounts, not Ruan projects. Sources last checked on December 22, 2026.
 
@@ -83,7 +84,7 @@ Often they don't cover the same work. Check whether each one includes tooling, a
 - **You need it in two or three weeks and it's your first order there.** Try a local shop first.
 - **You need one circuit board or one standard part.** An online service that quotes from an uploaded file may be simpler.
 
-This kit is for jobs with several processes, assembly, or details that need discussion.
+This kit is for jobs with several processes, assembly, or details that need discussion. Not sure who to ask? See [box build service or sourcing agent](guides/box-build-service-or-sourcing-agent.md).
 
 ## Feedback
 
