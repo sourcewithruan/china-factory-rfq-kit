@@ -9,7 +9,7 @@ This kit has a bilingual English-Chinese RFQ spec sheet, a quote comparison tabl
 | [Spec sheet / 规格确认单](templates/spec-sheet.md) | Ask for quotes in English and Chinese |
 | [Quote comparison](templates/quote-comparison.csv) | See what each price includes |
 | [Sample checklist / 样品验收清单](templates/sample-checklist.md) | Check the first sample against the spec sheet |
-| [Filled-in example](example/spec-sheet.md) | See how much detail to give (made-up project) |
+| [Filled-in example: 16nx](example/16nx-spec-sheet.md) | See the sheet used on a real open-source MIDI controller |
 
 > **v0, draft.** These templates have not been tested on a completed order yet, and the Chinese has not been reviewed by someone who works in manufacturing. The cases below are other people's published accounts, not Ruan projects. Sources last checked on December 22, 2026.
 
@@ -35,6 +35,8 @@ Simon Berens published [an account of making the first 500 units of a lamp in Ch
 | Total cable length was specified, but not how much should stick out of the base. Some customers had to unscrew the base to finish assembly. | Give the length outside the case as well as the total (line 20). |
 | The labels on two circuit board pins were swapped, so the controls didn't respond. | Ask for a powered test of a fully assembled unit before the rest are made (line 13), and write down the pin order (line 20). |
 | A supplier shipped two types of screws, and one type was too short to use. | List screws in the parts list and require approval for substitutes (lines 14 and 21). |
+
+We also filled in the sheet for [16nx, an open-source MIDI controller](example/16nx-spec-sheet.md). Its board files are detailed, but the public files we read don't state the panel material, panel thickness, screw length or spacer height, and one jack has two different part numbers. A supplier would have to ask or guess.
 
 A 2020 [Microsoft Research study](https://www.microsoft.com/en-us/research/publication/beyond-the-prototype-understanding-the-challenge-of-scaling-hardware-device-production/) interviewed 25 people who had taken hardware prototypes into low-volume production. How thoroughly people prepared for manufacturing was one of its four main themes.
 
