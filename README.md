@@ -1,19 +1,17 @@
-# China Factory RFQ Kit: bilingual templates for custom prototypes and small batches
+# How to get a quote from a Chinese factory for 1 to 30 units of an electronics product
 
-Fill in one spec sheet in English and Chinese, compare quotes line by line, and check the first sample against the same sheet.
+This kit has a bilingual English-Chinese RFQ spec sheet, a quote comparison table and a sample checklist. It is for small orders that combine a circuit board, a case and assembly, such as a keyboard, a lamp or a MIDI controller.
 
-For makers, students and small teams ordering custom parts or a complete product from a factory or sourcing agent in China.
+**Short answer:** send every supplier the same file revision, quantity, materials, critical dimensions, assembly scope, tests, acceptance rules and delivery address. Ask them to answer line by line, and to list what their price leaves out. Settle what happens if the sample fails before you pay.
 
-> **v0, draft.** These templates have not been tested on a completed order yet. We'll note here when they have.
+| File | Use it to |
+|---|---|
+| [Spec sheet / 规格确认单](templates/spec-sheet.md) | Ask for quotes in English and Chinese |
+| [Quote comparison](templates/quote-comparison.csv) | See what each price includes |
+| [Sample checklist / 样品验收清单](templates/sample-checklist.md) | Check the first sample against the spec sheet |
+| [Filled-in example](example/spec-sheet.md) | See how much detail to give (made-up project) |
 
-## Start here
-
-1. Copy the [spec sheet](templates/spec-sheet.md) and fill in what you know. Write `UNKNOWN` where you don't.
-2. Send the same version to every supplier. Ask them to answer each line.
-3. Put the replies in the [quote comparison](templates/quote-comparison.csv). Leave unknown costs as `UNKNOWN`, never as 0.
-4. When the sample arrives, go through the [sample checklist](templates/sample-checklist.md).
-
-Not sure how much detail to give? See a [filled-in example](example/spec-sheet.md).
+> **v0, draft.** These templates have not been tested on a completed order yet, and the Chinese has not been reviewed by someone who works in manufacturing. The cases below are other people's published accounts, not Ruan projects. Sources last checked on December 22, 2026.
 
 ## What should an RFQ to a Chinese factory include?
 
@@ -27,9 +25,49 @@ Not sure how much detail to give? See a [filled-in example](example/spec-sheet.m
 | Acceptance criteria | 验收标准 | Defines "done" before anyone pays |
 | Delivery place and date | 交货地点与日期 | Freight, duties and timing depend on it |
 
-## Why are two quotes for the same part so different?
+## What goes wrong when the spec leaves something out?
 
-Often they don't cover the same work. Check whether each one includes tooling, assembly, testing, packaging, freight, duties and rework. The [quote comparison](templates/quote-comparison.csv) gives each its own column.
+Simon Berens published [an account of making the first 500 units of a lamp in China](https://www.simonberens.com/p/lessons-learned-shipping-500-units). Several of the problems were details that nobody had written down or checked. His summary: "anything not precisely specified and tested would without fail go wrong."
+
+| What happened | What to put in your spec sheet |
+|---|---|
+| The drawing sent to the knob supplier was missing one spacing label. The gap came out 0.5 mm off. With a thicker white coating on top, some knobs scraped, and 1,000 were remade. | Mark every dimension that affects fit, and say whether it applies after coating (line 9). Ask for the drawing the subcontractor will actually use. |
+| Total cable length was specified, but not how much should stick out of the base. Some customers had to unscrew the base to finish assembly. | Give the length outside the case as well as the total (lines 9 and 11). |
+| The labels on two circuit board pins were swapped, so the controls didn't respond. | Ask for a powered test of a fully assembled unit before the rest are made (line 13). |
+| A supplier shipped two types of screws, and one type was too short to use. | List screws in the parts list and require approval for substitutes (lines 4 and 14). |
+
+A 2020 [Microsoft Research study](https://www.microsoft.com/en-us/research/publication/beyond-the-prototype-understanding-the-challenge-of-scaling-hardware-device-production/) interviewed 25 people who had taken hardware prototypes into low-volume production. How thoroughly people prepared for manufacturing was one of its four main themes.
+
+## Is it cheaper to make a prototype in China or in the US?
+
+It depends on the part. In one published comparison from 2022, TinyPilot's founder [ordered the same metal case from both](https://mtlynch.io/retrospectives/2022/11/):
+
+| | US shop | Chinese vendor |
+|---|---|---|
+| Price for one prototype | $857 | $139 |
+| Turnaround | 20 days | 31 days |
+| Founder's quality grade | D | A |
+
+He had contacted four local sheet metal shops, and one replied. He said much of the 31 days went into arranging logistics, and expected later rounds to take 10 to 20 days.
+
+This is one part, one shop on each side, and 2022 prices. He doesn't say whether $139 included shipping. Import rules have also changed since then.
+
+## What does it cost to import a sample from China to the US?
+
+Ask each supplier to quote freight, duties and customs separately. Two rules changed in 2026:
+
+- **Low-value shipments need customs entry.** The $800 exemption is [suspended indefinitely](https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm) for goods arriving by any route except international mail. Mail has its own rules.
+- **There is an added 12.5% duty.** It applies to [products of China](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm) entered on or after July 24, 2026, with listed exceptions. Other duties may apply too.
+
+Confirm the rate for your product with a customs broker. This isn't legal or tax advice.
+
+## When do Chinese factories close for Chinese New Year 2027?
+
+The official holiday is [February 5 to 13, 2027](https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm). Factories may stop for longer: TinyPilot's founder says some of his vendors are [unavailable for up to four weeks](https://mtlynch.io/retrospectives/2023/02/). Ask each supplier for the last day to order and the date work restarts.
+
+## Why are two quotes for the same product so different?
+
+Often they don't cover the same work. Check whether each one includes tooling, assembly, testing, packaging, freight, duties and rework. The [quote comparison](templates/quote-comparison.csv) gives each cost its own column, or a place to list it as not included. Write `UNKNOWN` for a missing cost, never 0.
 
 ## What should I agree on before paying?
 
@@ -38,9 +76,12 @@ Often they don't cover the same work. Check whether each one includes tooling, a
 - What happens if it fails: remake, refund, and who pays for shipping
 - Who receives the payment, and what each payment is for
 
-## When you don't need this
+## When should I not use a factory in China?
 
-If an online service can quote and make your single part from an uploaded file, that may be simpler. This kit is for jobs with several processes, assembly, or details that need discussion.
+- **You need it in two or three weeks and it's your first order there.** Try a local shop first.
+- **You need one circuit board or one standard part.** An online service that quotes from an uploaded file may be simpler.
+
+This kit is for jobs with several processes, assembly, or details that need discussion.
 
 ## Feedback
 
@@ -54,4 +95,4 @@ Have a real project of 1 to 30 units? [Tell us what you're building](https://sou
 
 ## License
 
-[CC BY 4.0](LICENSE). You can use, change and share these templates, including for commercial work. If you share them, credit "China Factory RFQ Kit by Ruan", link to this license, and note any changes. No warranty; this isn't legal advice.
+[CC BY 4.0](LICENSE). You can use, change and share these templates, including for commercial work. If you share them, credit "China Factory RFQ Kit by Ruan", link to this license, and note any changes. No warranty.
