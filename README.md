@@ -1,14 +1,16 @@
 # How to get a quote from a Chinese factory for 1 to 30 units of an electronics product
 
-This kit has a bilingual English-Chinese RFQ spec sheet, a quote comparison table and a sample checklist. It is for small orders that combine a circuit board, a case and assembly, such as a keyboard, a lamp or a MIDI controller.
+This kit has a bilingual English-Chinese RFQ spec sheet, a factory record, a quote comparison table, a sample checklist and a delivery record. It is for small orders that combine a circuit board, a case and assembly, such as a keyboard, a lamp or a MIDI controller.
 
 **Short answer:** send every supplier the same file revision, quantity, materials, critical dimensions, assembly scope, tests, acceptance rules and delivery address. Ask them to answer line by line, and to list what their price leaves out. Settle what happens if the sample fails before you pay.
 
 | File | Use it to |
 |---|---|
 | [Spec sheet / 规格确认单](templates/spec-sheet.md) | Ask for quotes in English and Chinese |
+| [Factory record / 工厂记录单](templates/factory-record.md) | Record who does each job, who gets paid and what was checked |
 | [Quote comparison](templates/quote-comparison.csv) | See what each price includes |
 | [Sample checklist / 样品验收清单](templates/sample-checklist.md) | Check the first sample against the spec sheet |
+| [Delivery record / 交付记录单](templates/delivery-record.md) | Settle who the importer is and what freight, duties and customs cost |
 | [Filled-in example: 16nx](example/16nx-spec-sheet.md) | See the sheet used on a real open-source MIDI controller |
 | [Guide: box build service or sourcing agent?](guides/box-build-service-or-sourcing-agent.md) | Decide who to ask first, with published agent fees |
 | [What is Open Agent Manufacturing (OAM)?](guides/open-agent-manufacturing.md) | See the process these templates belong to |
@@ -79,7 +81,8 @@ Often they don't cover the same work. Check whether each one includes tooling, a
 - Which file revision is being made
 - How the sample will be checked, and with what tool
 - What happens if it fails: remake, refund, and who pays for shipping
-- Who receives the payment, and what each payment is for
+- Who receives the payment, and what each payment is for. The [factory record](templates/factory-record.md) has a table for this
+- Who the importer is, and who pays if duties cost more than expected. See the [delivery record](templates/delivery-record.md)
 
 ## When should I not use a factory in China?
 

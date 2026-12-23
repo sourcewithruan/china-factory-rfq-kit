@@ -8,7 +8,7 @@
 
 ## What makes it "open", "agent" and "manufacturing"?
 
-- **Open:** the spec sheet, quote format and sample checklist are free to use and change. They belong to the project, and the buyer keeps the project file.
+- **Open:** the templates for each step are free to use and change. They belong to the project, and the buyer keeps the project file.
 - **Agent:** one agent coordinates the job. It can be a sourcing agent, an AI assistant, or a person working with one.
 - **Manufacturing:** the job ends with a finished product, not a list of suppliers.
 
@@ -31,12 +31,12 @@ The closest comparison is logistics. In 1996 [Accenture introduced the term 4PL]
 | Step | Shared format | The buyer approves |
 |---|---|---|
 | 1. Spec | One [spec sheet](../templates/spec-sheet.md) with a version number | The version sent to factories |
-| 2. Factories | A record of who makes each part, who assembles it and who gets paid | The factories chosen |
+| 2. Factories | A [factory record](../templates/factory-record.md) of who makes each part, who assembles it and who gets paid | The factories chosen |
 | 3. Quotes | The same [cost lines](../templates/quote-comparison.csv) from everyone, up to a delivered total | The quote, before any payment |
 | 4. Sample | A [checklist](../templates/sample-checklist.md) agreed before the sample is made | Pass or fail, in writing |
-| 5. Delivery | A record of who handles freight, customs and duties | The final cost and delivery terms |
+| 5. Delivery | A [delivery record](../templates/delivery-record.md) of who handles freight, customs and duties | The final cost and delivery terms |
 
-Steps 1, 3 and 4 have free templates. Steps 2 and 5 don't have one yet.
+Every step has a free template. They're drafts, and none has been used on a completed order yet.
 
 ## What can an AI agent do in OAM?
 
