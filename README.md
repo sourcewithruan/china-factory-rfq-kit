@@ -32,9 +32,9 @@ Simon Berens published [an account of making the first 500 units of a lamp in Ch
 | What happened | What to put in your spec sheet |
 |---|---|
 | The drawing sent to the knob supplier was missing one spacing label. The gap came out 0.5 mm off. With a thicker white coating on top, some knobs scraped, and 1,000 were remade. | Mark every dimension that affects fit, and say whether it applies after coating (line 9). Ask for the drawing the subcontractor will actually use. |
-| Total cable length was specified, but not how much should stick out of the base. Some customers had to unscrew the base to finish assembly. | Give the length outside the case as well as the total (lines 9 and 11). |
-| The labels on two circuit board pins were swapped, so the controls didn't respond. | Ask for a powered test of a fully assembled unit before the rest are made (line 13). |
-| A supplier shipped two types of screws, and one type was too short to use. | List screws in the parts list and require approval for substitutes (lines 4 and 14). |
+| Total cable length was specified, but not how much should stick out of the base. Some customers had to unscrew the base to finish assembly. | Give the length outside the case as well as the total (line 20). |
+| The labels on two circuit board pins were swapped, so the controls didn't respond. | Ask for a powered test of a fully assembled unit before the rest are made (line 13), and write down the pin order (line 20). |
+| A supplier shipped two types of screws, and one type was too short to use. | List screws in the parts list and require approval for substitutes (lines 14 and 21). |
 
 A 2020 [Microsoft Research study](https://www.microsoft.com/en-us/research/publication/beyond-the-prototype-understanding-the-challenge-of-scaling-hardware-device-production/) interviewed 25 people who had taken hardware prototypes into low-volume production. How thoroughly people prepared for manufacturing was one of its four main themes.
 

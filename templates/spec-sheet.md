@@ -26,6 +26,8 @@ Write `UNKNOWN / 待定` if you don't know. Supplier: reply on every line with *
 | 17 | Needed by / 期望到货日期 | | |
 | 18 | Who handles duties and customs / 关税与清关由谁负责 | | |
 | 19 | If it fails inspection / 验收不合格如何处理 | | |
+| 20 | Cables and connectors: pin order, total length, length outside the case / 线缆与连接器：针脚顺序、总长、外露长度 | | |
+| 21 | Screws and small parts: type, length, quantity / 螺丝及小零件：型号、长度、数量 | | |
 
 ## Questions for the supplier / 请供应商回答
 
@@ -34,6 +36,7 @@ Write `UNKNOWN / 待定` if you don't know. Supplier: reply on every line with *
 3. What would you change to make this easier to produce? / 为便于生产，您建议修改哪里？
 4. When does the lead time start, and are there holiday closures? / 交期从何时起算？期间是否有放假停工？
 5. How long is this quote valid? / 报价有效期多久？
+6. Can you send photos and measurements of the first assembled unit before making the rest? / 其余产品生产前，能否先提供首台整机的照片和实测尺寸？
 
 ## Changes / 变更记录
 
