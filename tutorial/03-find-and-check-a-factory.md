@@ -2,6 +2,8 @@
 
 *Chapter 3 of "Ordering from a Chinese factory yourself, for the first time". Written by [Ruan](https://sourcewithruan.com/), which works with sourcing agents, so we have an interest in that option.*
 
+**Short answer:** Look on supplier sites, at trade fairs, through referrals, or through a sourcing agent. Then check the exact Chinese company name on the business license, whether the company is active, photos of similar work, and a live video call from the workshop floor.
+
 Anyone can put a photo of a busy workshop online. Your job is to find a few candidates, then check three things: who they are, whether they make this kind of product, and who does the work they don't do.
 
 ## Where do I look?
@@ -40,6 +42,8 @@ Write the answers in the free [factory record](../templates/factory-record.md). 
 ## Do I need a sourcing agent?
 
 Probably not if one factory makes the whole thing and you can talk to it. One can help if you don't speak Chinese, can't visit, and need parts from several suppliers.
+
+Fees vary. As one published example, Jingsourcing charges [5% of the product value, with a $100 minimum](https://jingsourcing.com/pricing/), when you bring your own supplier.
 
 Before hiring one, ask for these in writing:
 

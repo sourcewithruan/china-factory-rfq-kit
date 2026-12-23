@@ -2,6 +2,8 @@
 
 *Chapter 2 of "Ordering from a Chinese factory yourself, for the first time". Written by [Ruan](https://sourcewithruan.com/). We haven't sent this example to a factory yet. Where we rely on someone else's experience, we link to it.*
 
+**Short answer:** A factory needs three things to quote: files that show the shape, a written spec for what files can't show (quantity, material, finish, assembly and testing), and a list of what you haven't decided. A photo and "how much for 10?" isn't enough.
+
 Imagine a friend texts you: "How much to paint my room?" You can't answer. How big is it? How many coats? Who's buying the paint? You'd either ask ten questions or say a random number.
 
 A factory that gets "How much for 10 of these?" with a photo is in the same spot. So before you write to anyone, get three things ready:

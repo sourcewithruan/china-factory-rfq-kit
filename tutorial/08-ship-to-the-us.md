@@ -2,6 +2,8 @@
 
 *Chapter 8 of "Ordering from a Chinese factory yourself, for the first time". Written by [Ruan](https://sourcewithruan.com/). This isn't legal or tax advice. Rules changed several times in 2026, so confirm with a licensed customs broker.*
 
+**Short answer:** Budget for freight, duty and customs handling, and agree in writing who the US importer is. Packages from China worth $800 or less no longer enter duty-free, except mail under its own rules, and most products of China have an added 12.5% duty since July 24, 2026.
+
 Many first-time buyers stop thinking when the factory says "shipped". Then a bill for duty arrives. Let's settle that before you order.
 
 ## What will I pay besides the product?
@@ -30,7 +32,7 @@ So when someone says "shipping and duties included", ask:
 
 If the factory or agent will be the importer, ask the broker about the rules for foreign importers that [change on January 5, 2027](https://www.bhfs.com/insight/cbp-posts-ifr-to-govern-qualifications-for-foreign-vs-domestic-importers-of-record/).
 
-## Before it leaves the factory
+## What should I check before it leaves the factory?
 
 - [ ] You've approved the batch in writing.
 - [ ] The invoice shows the real product, quantity and price. A lower number to save duty is a false declaration, so refuse it.
@@ -40,7 +42,7 @@ If the factory or agent will be the importer, ask the broker about the rules for
 
 **A product with radio or mains power** may need approval before you can sell it in the US. Ask about that while you're still designing.
 
-## When it arrives
+## What should I do when it arrives?
 
 Count the boxes, photograph any damage before opening, count the units, and compare the final bill with the quote. Keep the customs papers.
 

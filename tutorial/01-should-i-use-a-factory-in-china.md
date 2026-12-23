@@ -2,6 +2,8 @@
 
 *Chapter 1 of "Ordering from a Chinese factory yourself, for the first time". Written by [Ruan](https://sourcewithruan.com/). We use [16nx](https://github.com/16n-faderbank/16nx), an open-source music controller, as the example. We haven't ordered it.*
 
+**Short answer:** Use a Chinese factory for a small batch when your product has several parts, you already have one that works, and you can wait a couple of months. If you need one standard part, or need it within three weeks, a local shop or an instant-quote service is usually easier.
+
 Sometimes the answer is no, and it's cheaper to find that out now. Ask three questions.
 
 ## 1. How soon do you need it?
@@ -14,6 +16,8 @@ Price can still make the wait worthwhile. In 2022, TinyPilot's founder [ordered 
 
 - **One circuit board or one metal part:** use a service that prices your uploaded file. You may not need this guide.
 - **Several parts that must fit and work together:** this is where talking to factories pays off, and where things go wrong.
+
+Microsoft researchers [interviewed 25 people](https://www.microsoft.com/en-us/research/publication/beyond-the-prototype-understanding-the-challenge-of-scaling-hardware-device-production/) who had taken a hardware prototype into low-volume production. They found the step from one working prototype to many copies is still hard for a lot of people.
 
 16nx is the second kind: a board, two panels, 16 sliders, screws, firmware and a test.
 

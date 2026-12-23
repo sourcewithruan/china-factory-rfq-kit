@@ -2,6 +2,8 @@
 
 *Chapter 6 of "Ordering from a Chinese factory yourself, for the first time". Written by [Ruan](https://sourcewithruan.com/). This isn't legal advice.*
 
+**Short answer:** Pay only when the company name matches on the business license, the contract and the bank details. Tie each payment to something you can check, such as an approved sample or inspection photos. Don't pay 100% upfront on a first order if you can avoid it.
+
 Most of your protection comes before you pay. After the money leaves, you're asking for favors.
 
 ## Who am I paying?
