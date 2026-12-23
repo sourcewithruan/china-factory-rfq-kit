@@ -4,6 +4,8 @@ This kit has a bilingual English-Chinese RFQ spec sheet, a factory record, a quo
 
 **Short answer:** send every supplier the same file revision, quantity, materials, critical dimensions, assembly scope, tests, acceptance rules and delivery address. Ask them to answer line by line, and to list what their price leaves out. Settle what happens if the sample fails before you pay.
 
+**First time ordering from a factory?** Start with the [free 8-chapter guide](tutorial/README.md). It goes from "should I use a factory in China?" to getting the box delivered, using the templates below.
+
 | File | Use it to |
 |---|---|
 | [Spec sheet / 规格确认单](templates/spec-sheet.md) | Ask for quotes in English and Chinese |
