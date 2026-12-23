@@ -1,0 +1,31 @@
+name: Something is missing or wrong
+description: A supplier asked something the kit doesn't cover, or the English or Chinese needs fixing.
+body:
+  - type: markdown
+    attributes:
+      value: This issue will be public. Leave out confidential files, prices and names.
+  - type: dropdown
+    id: file
+    attributes:
+      label: Which file?
+      options:
+        - Spec sheet
+        - Quote comparison
+        - Sample checklist
+        - Example
+        - README
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did the supplier ask, or what should change?
+      description: English or Chinese is fine. 中英文都可以。
+    validations:
+      required: true
+  - type: input
+    id: product
+    attributes:
+      label: What kind of product was it?
+      placeholder: For example, a USB controller with a metal case

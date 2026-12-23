@@ -44,11 +44,13 @@ If an online service can quote and make your single part from an uploaded file, 
 
 ## Feedback
 
-If a factory asked you something this kit doesn't cover, open an issue. Please leave out confidential files, prices and names.
+If a factory asked you something this kit doesn't cover, [tell us here](../../issues/new/choose). Issues are public, so leave out confidential files, prices and names.
 
 ## Who maintains this
 
-[Ruan](https://sourcewithruan.com/) helps US buyers choose a sourcing agent in China, compare quotes and check samples. You can use these templates without us.
+[Ruan](https://sourcewithruan.com/) helps US buyers find the right factory in China for a prototype or first batch. We help you choose a sourcing agent to run the order, then compare quotes and check the first sample with you. You can use these templates without us.
+
+Have a real project of 1 to 30 units? [Tell us what you're building](https://sourcewithruan.com/quote?utm_source=github&utm_medium=referral&utm_campaign=rfq_kit).
 
 ## License
 
