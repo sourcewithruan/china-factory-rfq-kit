@@ -12,6 +12,7 @@ This kit has a bilingual English-Chinese RFQ spec sheet, a quote comparison tabl
 | [Filled-in example: 16nx](example/16nx-spec-sheet.md) | See the sheet used on a real open-source MIDI controller |
 | [Guide: box build service or sourcing agent?](guides/box-build-service-or-sourcing-agent.md) | Decide who to ask first, with published agent fees |
 | [What is standardized sourcing?](guides/standardized-sourcing.md) | See the shared process these templates belong to |
+| [Ruan MCP waitlist](guides/mcp-waitlist.md) | Tell us what an AI assistant should help with. Not live yet |
 
 > **v0, draft.** These templates have not been tested on a completed order yet, and the Chinese has not been reviewed by someone who works in manufacturing. The cases below are other people's published accounts, not Ruan projects. Sources last checked on December 22, 2026.
 

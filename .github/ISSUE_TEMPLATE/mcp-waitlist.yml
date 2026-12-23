@@ -1,0 +1,27 @@
+name: Join the Ruan MCP waitlist
+description: Three questions about using an AI assistant to get a custom product made. Not live yet.
+title: "MCP waitlist: "
+body:
+  - type: markdown
+    attributes:
+      value: This page will be public. Leave out confidential files, prices, names and contact details.
+  - type: textarea
+    id: product
+    attributes:
+      label: What are you making?
+      description: One or two sentences, and roughly how many units.
+      placeholder: A desk lamp with a circuit board and a metal case, about 20 units
+    validations:
+      required: true
+  - type: textarea
+    id: stuck
+    attributes:
+      label: Where are you stuck now?
+      placeholder: I have three quotes and can't tell what each one includes
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Which AI tool do you use, if any?
+      placeholder: Claude, ChatGPT, Cursor, none
