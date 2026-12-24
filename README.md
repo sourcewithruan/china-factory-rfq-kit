@@ -65,8 +65,8 @@ This is one part, one shop on each side, and 2022 prices. He doesn't say whether
 
 Ask each supplier to quote freight, duties and customs separately. Two rules changed in 2026:
 
-- **Low-value shipments need customs entry.** The $800 exemption is [suspended indefinitely](https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm) for goods arriving by any route except international mail. Mail has its own rules.
-- **There is an added 12.5% duty.** It applies to [products of China](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm) entered on or after July 24, 2026, with listed exceptions. Other duties may apply too.
+- **Low-value shipments need customs entry.** The $800 exemption is suspended indefinitely for [all routes except mail](https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm) and, in a separate rule, for [international mail](https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12669.htm). Mail has its own entry process.
+- **There is an added 12.5% duty.** It applies to [products of China](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm) entered on or after July 24, 2026, with [listed exceptions](https://content.govdelivery.com/bulletins/gd/USDHSCBP-421d887). Listed aluminum, steel and copper articles are among them and may owe a different duty. The 12.5% comes on top of the base duty. Many products also owe [earlier duties on China](https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22925.htm), which [generally add up](https://www.cov.com/news-and-insights/insights/2026/08/current-and-forthcoming-section-301-trade-actions-by-the-trump-administration) with it.
 
 Confirm the rate for your product with a customs broker. This isn't legal or tax advice.
 

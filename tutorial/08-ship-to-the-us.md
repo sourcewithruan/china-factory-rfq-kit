@@ -2,7 +2,7 @@
 
 *Chapter 8 of "Ordering from a Chinese factory yourself, for the first time". Written by [Ruan](https://sourcewithruan.com/). This isn't legal or tax advice. Rules changed several times in 2026, so confirm with a licensed customs broker.*
 
-**Short answer:** Budget for freight, duty and customs handling, and agree in writing who the US importer is. Packages from China worth $800 or less no longer enter duty-free, except mail under its own rules, and most products of China have an added 12.5% duty since July 24, 2026.
+**Short answer:** Budget for freight, duty and customs handling, and agree in writing who the US importer is. Packages from China worth $800 or less no longer enter duty-free, and that includes international mail. Most products of China have an added 12.5% duty since July 24, 2026, on top of the base duty and, for many products, earlier duties on China.
 
 Many first-time buyers stop thinking when the factory says "shipped". Then a bill for duty arrives. Let's settle that before you order.
 
@@ -15,10 +15,10 @@ Many first-time buyers stop thinking when the factory says "shipped". Then a bil
 
 Two things to know in 2026:
 
-- **Small packages aren't duty-free anymore.** The $800 exemption is [suspended indefinitely](https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm) for everything except international mail, which has its own rules.
-- **Most products of China have an added 12.5% duty** since [July 24, 2026](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm), with listed exceptions. Other duties can come on top.
+- **Small packages aren't duty-free anymore.** The $800 exemption is suspended indefinitely for [all routes except mail](https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm) and, in a separate rule, for [international mail](https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12669.htm).
+- **Most products of China have an added 12.5% duty** since [July 24, 2026](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm), with [listed exceptions](https://content.govdelivery.com/bulletins/gd/USDHSCBP-421d887). Listed aluminum, steel and copper articles are among them and may owe a different duty. The 12.5% comes on top of the base duty. Many products also owe [earlier duties on China](https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22925.htm), which [generally add up](https://www.cov.com/news-and-insights/insights/2026/08/current-and-forthcoming-section-301-trade-actions-by-the-trump-administration) with it.
 
-On $1,000 of goods, that added duty alone is $125. To find the rest you need your product's tariff code, called an HTS code. Ask a customs broker to confirm it.
+On $1,000 of goods, that added duty alone is $125, and it may not be the only one. To find the rest you need your product's tariff code, called an HTS code. Ask a customs broker to confirm it before you order.
 
 ## Who is the importer?
 
@@ -54,4 +54,4 @@ Note what surprised you, what cost more than expected, and what you'd put in the
 
 [Tell us what this guide missed](../../../issues/new/choose), and we'll fix it. Issues are public, so leave out names and prices you want to keep private.
 
-*Sources checked December 23, 2026.*
+*Sources checked December 23, 2026. Duty section corrected December 24, 2026.*
