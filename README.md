@@ -2,6 +2,11 @@
 
 This kit has a bilingual English-Chinese RFQ spec sheet, a factory record, a quote comparison table, a sample checklist and a delivery record. It is for small orders that combine a circuit board, a case and assembly, such as a keyboard, a lamp or a MIDI controller.
 
+**Price data and suppliers, read December 23, 2026:**
+
+- [PCB assembly cost at 10, 50 and 100 boards](guides/pcb-assembly-cost-10-50-100.md): one real controller board at JLCPCB's published prices, with every fee listed
+- [Electronics box build suppliers for 10 to 100 finished units](guides/box-build-suppliers-10-100-units.md): stated minimums, required files, lead times and failure terms
+
 **Short answer:** send every supplier the same file revision, quantity, materials, critical dimensions, assembly scope, tests, acceptance rules and delivery address. Ask them to answer line by line, and to list what their price leaves out. Settle what happens if the sample fails before you pay.
 
 **First time ordering from a factory?** Start with the [free 8-chapter guide](tutorial/README.md). It goes from "should I use a factory in China?" to getting the box delivered, using the templates below.
@@ -106,3 +111,5 @@ Have a real project of 1 to 30 units? [Tell us what you're building](https://sou
 ## License
 
 [CC BY 4.0](LICENSE). You can use, change and share these templates, including for commercial work. If you share them, credit "China Factory RFQ Kit by Ruan", link to this license, and note any changes. No warranty.
+
+One file has a different license: the [parts price list](guides/pcb-assembly-cost-lines.csv) is adapted from the [16nx parts list](https://github.com/16n-faderbank/16nx/blob/main/16nx-bom.csv) by Tom Armitage and is shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
