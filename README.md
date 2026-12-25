@@ -9,7 +9,7 @@ This kit has a bilingual English-Chinese RFQ spec sheet, a factory record, a quo
 
 **Short answer:** send every supplier the same file revision, quantity, materials, critical dimensions, assembly scope, tests, acceptance rules and delivery address. Ask them to answer line by line, and to list what their price leaves out. Settle what happens if the sample fails before you pay.
 
-**First time ordering from a factory?** Start with the [free 8-chapter guide](tutorial/README.md). It goes from "should I use a factory in China?" to getting the box delivered, using the templates below.
+**First time ordering from a factory?** Start with the [free 8-chapter guide](tutorial/README.md). It goes from "should I use a factory in China?" to getting the box delivered, using the templates below. For the whole process on one page, with messages to copy in English and Chinese, read [How to find your own factory in China](guides/find-your-own-factory.md).
 
 | File | Use it to |
 |---|---|
@@ -19,6 +19,8 @@ This kit has a bilingual English-Chinese RFQ spec sheet, a factory record, a quo
 | [Sample checklist / 样品验收清单](templates/sample-checklist.md) | Check the first sample against the spec sheet |
 | [Delivery record / 交付记录单](templates/delivery-record.md) | Settle who the importer is and what freight, duties and customs cost |
 | [Filled-in example: 16nx](example/16nx-spec-sheet.md) | See the sheet used on a real open-source MIDI controller |
+| [Guide: how to find your own factory in China](guides/find-your-own-factory.md) | Follow an order of 1 to 30 custom pieces from idea to delivery, step by step |
+| [Guide: how to become a China sourcing agent](guides/become-a-sourcing-agent.md) | Learn the skills, factory checks, inspection, pricing and paperwork |
 | [Guide: box build service or sourcing agent?](guides/box-build-service-or-sourcing-agent.md) | Decide who to ask first, with published agent fees |
 | [What is Open Agent Manufacturing (OAM)?](guides/open-agent-manufacturing.md) | See the process these templates belong to |
 | [Ruan MCP waitlist](guides/mcp-waitlist.md) | Tell us what an AI assistant should help with. Not live yet |

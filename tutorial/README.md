@@ -11,4 +11,6 @@ A free guide in eight short chapters, for people who built one of something and 
 7. [How do I check a sample?](07-check-the-sample.md)
 8. [How do I ship it to the US, and who pays the duty?](08-ship-to-the-us.md)
 
+Want it all on one page? Read [How to find your own factory in China](../guides/find-your-own-factory.md). Want to do this work for other people? Read [How to become a China sourcing agent](../guides/become-a-sourcing-agent.md).
+
 **What this is based on:** official rules, published advice from lawyers and manufacturers, and accounts by people who have done it, linked where we use them. We haven't completed an order with this guide yet. If you try it, [tell us where it breaks](../../../issues/new/choose).
