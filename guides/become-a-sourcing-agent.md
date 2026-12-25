@@ -6,7 +6,7 @@ A sourcing agent helps a buyer find the right factory and get an order made prop
 
 This guide takes you from "what is this job?" to your first paid client. Most sections have something to do and a way to know you're done.
 
-**Please read this first.** This guide is by [Ruan](https://sourcewithruan.com/), a standardized sourcing platform for custom manufacturing in China. We help buyers choose agents, so we'd like there to be more good ones. We haven't completed an order yet. What follows is built from laws, job ads, published prices and accounts by people who do this work, and we link to them. Prices are what sellers publish, not what you'll earn. It isn't legal or tax advice.
+**Please read this first.** This guide is by [Ruan](https://sourcewithruan.com/), a standardized sourcing platform for custom manufacturing in China. We help buyers choose agents, so we'd like there to be more good ones. On some projects we may do an agent's work ourselves. We haven't completed an order yet. What follows is built from laws, job ads, published prices and accounts by people who do this work, and we link to them. Prices are what sellers publish, not what you'll earn. It isn't legal or tax advice.
 
 ---
 
@@ -65,7 +65,7 @@ You may not enjoy it if you want quick money. We couldn't find any figures on ho
 
 Don't say you have a skill. Make one thing that shows it. By the end of this list you'll have a folder that says more than a résumé.
 
-**1. Turn a wish into a spec.**
+**Skill 1. Turn a wish into a spec.**
 
 Clients say "like this, but nicer". You turn that into material, size, finish, quantity and test.
 
@@ -73,7 +73,7 @@ Clients say "like this, but nicer". You turn that into material, size, finish, q
 
 *Prove it:* a sheet a stranger can explain back to you.
 
-**2. Read a drawing.**
+**Skill 2. Read a drawing.**
 
 You don't have to design. You do have to see which size matters and what the tolerance means.
 
@@ -81,7 +81,7 @@ You don't have to design. You do have to see which size matters and what the tol
 
 *Prove it:* the drawing, marked up, next to your measurements.
 
-**3. Know one process deeply.**
+**Skill 3. Know one process deeply.**
 
 Pick one: machining, sheet metal, injection molding, circuit board assembly, sewing. Knowing one well beats knowing ten by name.
 
@@ -89,45 +89,45 @@ Pick one: machining, sheet metal, injection molding, circuit board assembly, sew
 
 *Prove it:* one page called "How this is made, and what drives the price".
 
-**4. Find factories.**
+**Skill 4. Find factories.**
 
 *Learn it:* build a list of 20 for one process in one region.
 
 *Prove it:* the list, with a reason next to each one you crossed off.
 
-**5. Check factories.**
+**Skill 5. Check factories.**
 
-*Learn it:* section 6 below.
+*Learn it:* [Part 3, section 6](#6-find-and-check-a-factory-as-a-professional), "Find and check a factory".
 
 *Prove it:* three finished [factory records](https://github.com/sourcewithruan/china-factory-rfq-kit/blob/main/templates/factory-record.md).
 
-**6. Compare quotes.**
+**Skill 6. Compare quotes.**
 
 *Learn it:* put every cost on its own line. A missing cost is UNKNOWN, never 0.
 
 *Prove it:* a comparison with its open questions listed.
 
-**7. Negotiate without breaking anything.**
+**Skill 7. Negotiate without breaking anything.**
 
 From January to October 2026, larger manufacturers in China made [about 5% of revenue as profit](https://www.stats.gov.cn/english/PressRelease/202611/t20261130_1965970.html). There often isn't much to squeeze. Trade things instead: a standard color, a simpler part, a flexible date.
 
 *Prove it:* a before-and-after note showing what changed besides the price.
 
-**8. Follow an order.**
+**Skill 8. Follow an order.**
 
 In Chinese this is its own profession, 跟单. Materials in, first production unit checked, halfway check, finished, packed, loaded.
 
 *Learn it:* keep a dated log with photos, even for a small order of your own.
 
-*Prove it:* one weekly update, like the one in section 8.
+*Prove it:* one weekly update, like the one in Part 3, section 8.
 
-**9. Inspect.**
+**Skill 9. Inspect.**
 
 *Learn it:* take 20 identical items. Inspect them, wait a day, inspect them again. See how often you disagree with yourself.
 
 *Prove it:* an inspection report with photos and numbers.
 
-**10. Understand shipping words.**
+**Skill 10. Understand shipping words.**
 
 EXW, FOB, FCA, DAP, DDP, tariff code, importer of record. You don't file customs papers. You do need to know who does.
 
@@ -135,7 +135,7 @@ EXW, FOB, FCA, DAP, DDP, tariff code, importer of record. You don't file customs
 
 *Prove it:* explain the five delivery terms to a friend, using one product.
 
-**11. Write clearly in two languages.**
+**Skill 11. Write clearly in two languages.**
 
 Much of the job is this. After each call, one short summary: what we decided, who does it, by when.
 
@@ -295,7 +295,7 @@ The quiet problem in this trade is being paid twice: once by the client, and onc
 
 **It isn't only a matter of taste.** In outline:
 
-- **China's Anti-Unfair Competition Law,** in force since October 15, 2025, [covers both giving and taking bribes](https://www.csrc.gov.cn/beijing/c105536/c7582544/content.shtml), and it names people hired by the buyer to handle a deal. That can be you. An open commission to an intermediary is allowed, if both sides record it truthfully. We'd tell the client too.
+- **China's Anti-Unfair Competition Law,** in force since October 15, 2025, [covers both giving and taking bribes](https://www.csrc.gov.cn/beijing/c105536/c7582544/content.shtml), and it names people hired by the buyer to handle a deal. That can be you. An open commission to an intermediary is allowed, if both sides record it truthfully. But if a client hired you, tell them first and get their OK in writing. In some places, [such as New York](https://www.nysenate.gov/legislation/laws/PEN/180.05), an agent who secretly takes money to favor a supplier commits a crime.
 - **China's Civil Code** says an intermediary who deliberately hides important facts and harms the client [can't claim the fee and must compensate](https://fgk.chinatax.gov.cn/zcfgk/c100009/c5212250/content.html).
 - **In a 1976 US case,** a company manager who secretly took commissions from a supplier [had to give up their salary for that period](https://law.justia.com/cases/federal/appellate-courts/F2/538/170/93054/). That was an employee and not an outside agent, but the lesson carries over.
 
@@ -345,7 +345,7 @@ Rules here changed in 2025 and 2026, and they depend on who you are and where yo
 
 **If you're a foreigner in China**
 
-- Working [without a permit, or outside what it covers](https://www.nia.gov.cn/n741440/n741547/c1013311/content.html) is illegal employment. Don't assume a tourist or student visa lets you work. Get advice first.
+- Working [without a permit, or outside what it covers](https://www.nia.gov.cn/n741440/n741547/c1013311/content.html) is illegal employment. Don't assume a tourist, business or student visa lets you work. Get advice first.
 
 **If you're outside China**
 

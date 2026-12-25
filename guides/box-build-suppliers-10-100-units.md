@@ -77,7 +77,7 @@ A lead time that starts after all parts arrive does not include the time needed 
 | [EMS, Inc.](https://emscable.com/faqs/) | 12 months on manufacturing defects. Remedy not stated |
 | [ABX Engineering](https://abxengineering.com/wp-content/uploads/Terms-and-Conditions-of-Sale_1.00-2024.pdf) | 60 days from the date of manufacture. Components and bare boards excluded. Units that fail testing and cannot be repaired are shipped and billed |
 | [PCBWay](https://www.pcbway.com/return_policy.html) | Return request within 14 days of receipt, quality claims within one month. Names boards, board assembly and custom parts, not finished units |
-| [Elecrow](https://www.elecrow.com/terms-and-condition) | Report faults within 15 days of receipt. Remake or refund for its own [production faults](https://www.elecrow.com/pcb-assembly.html) |
+| [Elecrow](https://www.elecrow.com/terms-and-condition) | Report faults within 15 days of receipt. The buyer can request a remake or refund for Elecrow's own [production faults](https://www.elecrow.com/pcb-assembly.html). No other returns of goods made to specification |
 | [NextPCB](https://www.nextpcb.com/terms-of-service) | Boards: return request [within 20 days](https://www.nextpcb.com/return-policy) of receipt. Replacement, discount or refund by negotiation. In a dispute, the buyer provides a third-party test report |
 | [MacroFab](https://www.macrofab.com/legal/msa), boards | 365 days from the date of manufacture on workmanship. Reject within 10 days of receipt, or the units count as accepted and only the warranty applies |
 | [Anvol](https://anvol.dev/services/pilot-small-batch/) | Every unit is tested before shipping. No term found for the period after delivery |

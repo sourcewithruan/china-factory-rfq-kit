@@ -8,7 +8,7 @@ There's an order to it, and you only need to answer one question at a time.
 
 This guide walks through all of it. Most steps have something small to do and a way to tell when you're done. Where a message helps, there's one to copy, in English and Chinese.
 
-**Before we start, three things to know about us.** This guide is by [Ruan](https://sourcewithruan.com/), a standardized sourcing platform for custom manufacturing in China. We help buyers choose sourcing agents, so we have an interest when we talk about hiring one. We haven't completed an order yet, so wherever we can, we link to someone who has done it. The rest is our own suggestion. And the bilingual messages are our own drafts, not yet tested on a real factory.
+**Before we start, three things to know about us.** This guide is by [Ruan](https://sourcewithruan.com/), a standardized sourcing platform for custom manufacturing in China. We help buyers choose sourcing agents, and on some projects we may do that work ourselves, so we have an interest when we talk about hiring one. We haven't completed an order yet, so wherever we can, we link to someone who has done it. The rest is our own suggestion. And the bilingual messages are our own drafts, not yet tested on a real factory.
 
 ---
 
@@ -61,10 +61,10 @@ A good choice here can save you real money before you've written to anyone.
 
 Every process has a cost to get started and a cost per piece. At ten pieces, the starting cost is nearly everything. So choose processes that are cheap to start:
 
-- **3D printing.** No tooling. Good for one to a few dozen, and for finding mistakes.
+- **3D printing.** No tooling. Good for finding mistakes. Our rule of thumb is one to ten pieces, or a few dozen if they're small.
 - **CNC machining.** Cut from solid metal or plastic. No tooling, higher price per piece.
 - **Laser cutting and bending.** Flat sheets, cut and folded. Often the cheapest way to a tidy case.
-- **Silicone mold, or "vacuum casting".** Good for tens of plastic parts. One shop publishes [20 to 25 parts per mold, and 10 to 12 if they're clear or complex](https://waykenrm.com/technologies/urethane-vacuum-casting/), so ask yours for a number. The parts are cast in a resin that imitates the final plastic, so ask how it handles heat and wear too.
+- **Silicone mold, or "vacuum casting".** Good for tens of plastic parts. One shop publishes [20 to 25 parts per mold, and 10 to 12 if they're clear or complex](https://waykenrm.com/technologies/urethane-vacuum-casting/), and [one product founder's estimate](https://www.youtube.com/watch?v=3l6dvWVpHlk) is 15 to 50, so ask yours for a number. The parts are cast in a resin that imitates the final plastic, so ask how it handles heat and wear too.
 - **Aluminum or steel mold.** For hundreds and thousands. At Protolabs, a US company, molds [start at $1,495](https://www.protolabs.com/services/injection-molding/).
 
 Try to design the mold away. Could the case be two flat panels and some spacers? Could it be a box somebody already sells, with your holes cut in it?
@@ -99,7 +99,7 @@ A good request has three parts:
 
 **Which sizes matter?** Pick the three to five that decide whether it fits. Mark those on a PDF drawing and give each one a limit, like 40.0 ± 0.1 mm. Mark any screw threads too, because the 3D file often won't show them. For everything else, ask the shop to write down its standard tolerance (how far off a size may be). If you mark everything as critical, you may pay for precision you don't need.
 
-**What happens when a detail goes missing?** Simon Berens [had 500 lamps made](https://www.simonberens.com/p/lessons-learned-shipping-500-units) and wrote it all down, generously. He gave the total cable length but not how much should stick out of the base, so some lamps were built with too much wire left inside. On another part, a supplier's drawing was missing one spacing label. The factory had to remake 1,000 knobs.
+**What happens when a detail goes missing?** Simon Berens [had 500 lamps made](https://www.simonberens.com/p/lessons-learned-shipping-500-units) and wrote it all down, generously. He gave the total cable length but not how much should stick out of the base, so some lamps were built with too much wire left inside. On another part, the drawing the supplier received was missing one spacing label. The factory had to remake 1,000 knobs.
 
 **Do this (an hour).** Fill in our free [spec sheet](https://github.com/sourcewithruan/china-factory-rfq-kit/blob/main/templates/spec-sheet.md). Put a version number on it. For anything undecided, write UNKNOWN, then say what you'd like the factory to do about it:
 
@@ -123,7 +123,7 @@ The unit price is only one line. Write down all of them, even the ones you can't
 
 Missing a number? Write UNKNOWN, never 0. A zero looks like good news. For the duty line, read Step 14 now. The bill comes late, but the answer belongs in this budget.
 
-**On time,** plan around Lunar New Year. The official holiday in 2027 is [February 5 to 13](https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm), but plan for more. One fulfillment company tells its customers to expect factories to close for [about two weeks](https://www.shipbob.com/blog/chinese-new-year-shutdown/), and catching up takes longer. If your first order would have to be rushed to beat the holiday, use the time to finish the spec and order after it.
+**On time,** plan around Lunar New Year. The official holiday in 2027 is [February 5 to 13](https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm), but plan for more. One fulfillment company tells its customers to expect factories to close for [about two weeks](https://www.shipbob.com/blog/chinese-new-year-shutdown/), and catching up takes longer. TinyPilot's founder has seen vendors unavailable for [up to four weeks](https://mtlynch.io/retrospectives/2023/02/). If your first order would have to be rushed to beat the holiday, use the time to finish the spec and order after it.
 
 Then add some room. In a study of Kickstarter technology projects from 2013 to 2015, [no more than about a third were delivered on time](https://www.cambridge.org/core/journals/design-science/article/identifying-challenges-in-crowdfunded-product-development-a-review-of-kickstarter-projects/F2659234936B8349EAF5AFCFBA2199E8).
 
@@ -429,16 +429,16 @@ Ask this before you accept any "shipping and duties included" price:
 
 **If you're in the US,** as of December 24, 2026:
 
-- Small packages aren't duty-free anymore. The $800 exemption is suspended for [international mail](https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12669.htm) and for [everything that comes another way](https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm), such as by courier.
-- Most products of China have [an added 12.5% duty](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm), with exceptions. An exception isn't always cheaper: many steel, aluminum and copper goods fall under a separate tariff instead. The 12.5% comes on top of the normal duty, and many products also owe [earlier duties](https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22925.htm). A [further duty was proposed](https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24549.htm) in December. It isn't final, so check again just before you ship.
+- Small packages aren't duty-free anymore. The $800 exemption is suspended for [international mail](https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12669.htm) and for [everything that comes another way](https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm), such as by courier. Mail needs [a customs entry and a bond](https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs) too. From [January 20, 2027](https://www.govinfo.gov/content/pkg/FR-2026-10-22/html/2026-21600.htm), mailed goods that owe one of the added duties can't use the simple mail entry anymore, only a formal entry or a new electronic one. Goods that owe antidumping duty always need a formal entry. If your factory wants to ship by post, ask who will file it and what it costs.
+- Most products of China have [an added 12.5% duty](https://www.govinfo.gov/content/pkg/FR-2026-07-28/html/2026-15181.htm), with exceptions. An exception isn't always cheaper: many steel, aluminum and copper goods fall under [a separate tariff](https://www.govinfo.gov/content/pkg/FR-2026-04-09/html/2026-06960.htm) instead, usually 25% or 50% of the full value. The base duty, [an earlier 25% duty on China](https://www.govinfo.gov/content/pkg/FR-2024-09-18/html/2024-21217.htm) and [antidumping duty](https://www.govinfo.gov/content/pkg/FR-2026-08-17/html/2026-16753.htm) can come on top of that. It depends on the tariff code, not just the material. The 12.5% comes on top of the normal duty, and many products also owe [earlier duties](https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22925.htm). A [further duty was proposed](https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24549.htm) in December. It could bring the 12.5% up to as much as 20%, or 40% if the US decides its talks with China aren't enough. The notice doesn't list an exemption for metal parts. Because many of them skip the 12.5%, they could owe the whole new duty, up to 20%, on top of the others. It isn't final, so check again just before you ship.
 - The importer owes the duty. If you give the money to a broker and [the broker doesn't pay it on, you still owe it](https://www.law.cornell.edu/cfr/text/19/141.1).
-- Rules for foreign companies acting as importer [change on January 5, 2027](https://www.bhfs.com/insight/cbp-posts-ifr-to-govern-qualifications-for-foreign-vs-domestic-importers-of-record/).
+- From [January 5, 2027](https://www.bhfs.com/insight/cbp-posts-ifr-to-govern-qualifications-for-foreign-vs-domestic-importers-of-record/), the customs entry has to say whether the importer is a US or a foreign one, or [customs will reject it](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4376163). If you import in your own name and aren't a US citizen or green card holder, [you count as foreign](https://www.govinfo.gov/content/pkg/FR-2026-11-06/html/2026-22735.htm). A company has to be registered and located in the US, and either be at least 51% owned and controlled by citizens or green card holders, or own a significant amount of US real estate. A foreign importer [has to use a customs broker](https://www.cbp.gov/trade/strengthening-customs-enforcement), so ask the broker if they can file for one.
 
 On $780 of goods, the added 12.5% is $97.50, and that's only one of the lines. To find the rest you need your product's tariff code. A customs broker can confirm it. Ask before you order.
 
 **If you're somewhere else,** the questions are the same and the numbers are different. We've only researched the US rules so far, so check with your own customs office or a broker.
 
-**Will you sell it?** Before you order, ask which safety rules cover your product where it's going. Anything electronic, or made for children, food or skin, deserves a proper look. In the US, for example, the importer can be [the one responsible for the FCC paperwork](https://www.law.cornell.edu/cfr/text/47/2.909), and goods normally need a [country-of-origin mark](https://www.law.cornell.edu/cfr/text/19/134.11). A CE or FCC logo on a prototype doesn't prove anything. Ask for the test report, and check that it names your model.
+**Will you sell it?** Before you order, ask which safety rules cover your product where it's going. Anything electronic, or made for children, food or skin, deserves a proper look. In the US, for example, the importer can be [the one responsible for the FCC paperwork](https://www.law.cornell.edu/cfr/text/47/2.909), and goods normally need a [country-of-origin mark](https://www.law.cornell.edu/cfr/text/19/134.11). A CE or FCC logo on a prototype doesn't prove anything. Ask for the test report, and check that it names your model. A product with Wi-Fi, Bluetooth or another radio usually [has to be certified](https://www.ecfr.gov/current/title-47/section-15.201) before you [import it to sell](https://www.ecfr.gov/current/title-47/section-2.803), so ask for its FCC ID too, look it up, and ask whether it covers the whole product or only the radio module inside. Prototypes you import only for testing [are treated differently](https://www.ecfr.gov/current/title-47/section-2.1204). If you'll sell something made for children, plan for testing by an outside lab that the CPSC, the US product safety agency, [has accepted](https://www.ecfr.gov/current/title-16/section-1110.3), and [a certificate that you, as the importer, issue](https://www.ecfr.gov/current/title-16/section-1110.7). Its details have to be [filed electronically with the customs entry](https://www.ecfr.gov/current/title-16/section-1110.13), or before arrival if it comes by mail, so have them ready before the goods ship.
 
 **Two rules to keep.** If there's a lithium battery, ask for its [test summary](https://www.law.cornell.edu/cfr/text/49/173.185) before you order, and tell the carrier. And refuse any offer to write a lower value on the invoice. That's a false declaration, and your name is on it.
 
@@ -481,7 +481,7 @@ Fees vary, and so does what they cover. Two published examples: JingSourcing [ch
 
 A good agent won't mind. They'll probably be glad you asked.
 
-This is also where Ruan fits: helping you choose an agent, and keeping everyone on the same spec, the same quote lines and the same prototype check. If you've read this far, you may not need us, and that's a good result.
+This is also where Ruan fits: helping you choose an agent, or sometimes doing the job ourselves, and keeping everyone on the same spec, the same quote lines and the same prototype check. If you've read this far, you may not need us, and that's a good result.
 
 ### Step 17. Write down what you learned
 

@@ -48,7 +48,7 @@ Sign and date the sample. You keep one and the factory keeps one. This is often 
 
 ## How do I check the whole batch, and what is AQL?
 
-For 10 units, check all 10. For hundreds you can't, so you agree how many to check and how many faults are allowed. That limit is called the **AQL**, or acceptance quality limit. ISO 2859-1 defines it as the quality level that is ["the worst tolerable"](https://qualityinspection.org/what-is-the-aql/). You'll often see AQL 2.5; Jingsourcing, for one, [lists it](https://jingsourcing.com/pricing/) as its inspection standard. You can also hire an inspection company to go before the goods ship.
+For 10 units, check all 10. For hundreds you can't, so you agree how many to check and how many faults are allowed. Both numbers come from a table. The batch size and inspection level set how many to check, and a level called the **AQL**, or acceptance quality limit, sets how many faults are allowed. AQL 2.5 doesn't mean at most 2.5% faults: [in one published example](https://qualityinspection.org/what-is-the-aql/), for a batch of 3,201 to 10,000 pieces, a sample of 200 still passes with 10 major defects. You'll often see AQL 2.5; Jingsourcing, for one, [lists it](https://jingsourcing.com/pricing/) as its inspection standard. You can also hire an inspection company to go before the goods ship.
 
 ## Try it
 
