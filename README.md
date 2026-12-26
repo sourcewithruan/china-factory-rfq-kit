@@ -9,6 +9,8 @@ This kit has a bilingual English-Chinese RFQ spec sheet, a factory record, a quo
 
 **Short answer:** send every supplier the same file revision, quantity, materials, critical dimensions, assembly scope, tests, acceptance rules and delivery address. Ask them to answer line by line, and to list what their price leaves out. Settle what happens if the sample fails before you pay.
 
+**Working with an AI assistant?** [run-china-custom-order](https://github.com/sourcewithruan/run-china-custom-order) puts the whole order into five steps, with one form each and the conditions for moving on. It is a target standard and has not been used on a real order yet.
+
 **First time ordering from a factory?** Start with the [free 8-chapter guide](tutorial/README.md). It goes from "should I use a factory in China?" to getting the box delivered, using the templates below. For the whole process on one page, with messages to copy in English and Chinese, read [How to find your own factory in China](guides/find-your-own-factory.md).
 
 | File | Use it to |
